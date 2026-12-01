@@ -819,6 +819,41 @@
    * ======================================================================= */
 
   var BLOG_POSTS = {
+    'agent-harness-selection': {
+      cat: '行业观察',
+      catEn: 'Industry',
+      date: '2026-11-29 09:28',
+      dateEn: '29 November 2026, 09:28',
+      title: '开源 Agent Harness 选型：DeepSeek Harness、OpenCode、Codex 怎么选？',
+      lede: '企业软件厂商二开智能体，除了执行效果，还要看能否剥离 Coding 默认设计、自由接入模型与工具、融合权限审批审计，以及低成本跟随上游升级。',
+      img: 'assets/blog-agent-harness-selection.jpg',
+      alt: '企业智能体底座怎么选：DeepSeek Harness 28.8 万 Star、OpenCode 22.9 万 Star、Codex 13.7 万 Star 三大开源 Agent Harness 对比。',
+      body: [
+        'DeepSeek Harness 在 GitHub 上已经拿到了 28.8 万 Star，OpenCode 也达到了 22.9 万。',
+        '',
+        '如果一家企业软件厂商要打造自己的智能体，选择哪个开源 Agent Harness 做二次开发比较合适？',
+        '',
+        '目前有三个值得关注的项目：',
+        '',
+        '• DeepSeek Harness：28.8 万 Star，全插件化架构，适合深度定制。',
+        '',
+        '• OpenCode：22.9 万 Star，模型中立，具备 SDK、Server 和插件机制，适合快速集成。',
+        '',
+        '• Codex：13.7 万 Star，提供 SDK 和 App Server，可以将 Agent 执行能力嵌入现有业务系统。',
+        '',
+        '对于 ERP、CRM、BI 等企业软件厂商，除了 Agent 的执行效果，还需要考虑：',
+        '',
+        '1. 能否剥离 Coding 场景的默认设计？',
+        '',
+        '2. 能否自由接入模型、业务工具和 Skill？',
+        '',
+        '3. 能否融合现有的权限、审批和审计体系？',
+        '',
+        '4. 二开之后，能否低成本跟随上游版本升级？',
+        '',
+        '如果由你负责技术选型，你会选择哪个？'
+      ].join('\n')
+    },
     'kimi-vs-deepseek': {
       cat: '行业观察',
       catEn: 'Industry',
@@ -1317,7 +1352,7 @@
               ['Acceptance, not configuration', 'A guide to proving the stack works end to end: handshake, environment parity, cold and warm latency, namespace isolation, audit chain.']
             ] },
           { h: 'Articles',
-            articles: ['kimi-vs-deepseek'] },
+            articles: ['agent-harness-selection', 'kimi-vs-deepseek'] },
           { note: 'Longer-form articles will be published here as the engineering notes are adapted. The primary source stays the repository, where each claim sits next to the code and the test that verifies it.' }
         ]
       },
@@ -2116,7 +2151,7 @@
               ['验收，而不是配置', '一份端到端证明这套栈可用的指南：握手、环境一致性、冷热延迟、命名空间隔离、审计链。']
             ] },
           { h: '文章',
-            articles: ['kimi-vs-deepseek'] },
+            articles: ['agent-harness-selection', 'kimi-vs-deepseek'] },
           { note: '更长的文章会在工程笔记整理成文后陆续发布在这里。一手资料仍然是仓库 —— 每个论断就挨着它的代码和验证它的测试。' }
         ]
       },
