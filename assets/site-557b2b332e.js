@@ -1604,7 +1604,6 @@
           { h: 'The founder behind it',
             tools: [
               ['Founder & developer — Hu Jingkun (胡景堃)', 'Nanjing University, a Project 985 and Project 211 institution. 22 years as a Human Resources Vice President at Fortune Global 500 companies. Author of the Mnemosyne OS engine.'],
-              ['Customer service — +86 756 8935999', 'Monday to Friday, during PRC business hours.'],
               ['Engineering — SkillHub', 'The internal component and skill distribution platform that ships alongside Mnemosyne OS.'],
               ['Open source — github.com/MnemosyneOS/mnemosyne', 'The complete engine, documentation and regression harnesses, MIT licensed.'],
               ['Package — PyPI ai-memo-os', 'Installed with a single pip command; no build step and no compiler.'],
@@ -1627,7 +1626,6 @@
         blocks: [
           { h: 'Direct channels',
             tools: [
-              ['Customer service — +86 756 8935999', 'Monday to Friday, during PRC business hours.'],
               ['Founder — Hu Jingkun 胡景堃', 'Sole founder and developer of Mnemosyne OS.'],
               ['Address — Tianhe Street No. 30, Guangdong-Macao In-Depth Cooperation Zone, China', 'Visits by appointment; please call ahead.'],
               ['GitHub Issues', 'Bug reports, feature requests and security-adjacent questions. Preferred for anything technical.'],
@@ -2396,7 +2394,6 @@
           { h: '背后的创始人',
             tools: [
               ['创始人及研发者 —— 胡景堃（Frank Hu）', '南京大学（985 / 211）毕业。22 年全球 500 强企业人力资源副总裁（HRVP）经历。Mnemosyne OS 引擎作者。'],
-              ['客服 —— +86 756 8935999', '周一至周五，中国境内工作时间。'],
               ['工程 —— SkillHub', '随 Mnemosyne OS 一同交付的内部组件与技能分发平台。'],
               ['开源 —— github.com/MnemosyneOS/mnemosyne', '完整的引擎、文档与回归套件，MIT 许可。'],
               ['发行 —— PyPI ai-memo-os', '一条 pip 命令即可安装，无需构建步骤，无需编译器。'],
@@ -2419,7 +2416,6 @@
         blocks: [
           { h: '直接联系方式',
             tools: [
-              ['客服 —— +86 756 8935999', '周一至周五，中国境内工作时间。'],
               ['创始人 —— 胡景堃（Frank Hu）', 'Mnemosyne OS 唯一创始人及研发者。'],
               ['地址 —— 中国粤澳深度合作区天河街30号', '来访请提前预约，先致电确认。'],
               ['GitHub Issues', '缺陷报告、功能请求与安全相关问题。技术类问题走这里最快。'],
@@ -3556,8 +3552,8 @@
    * ======================================================================= */
 
   var FORM_NOTE = {
-    en: 'Your message is stored in this site\u2019s own database and read by the team. For an immediate reply, call +86 756 8935999 or open an issue on GitHub.',
-    zh: '你的留言会存入本站自己的数据库，由团队逐条查阅。若需即时回复，请致电 +86 756 8935999，或在 GitHub 提交 Issue。'
+    en: 'Your message is stored in this site\u2019s own database and read by the team. For an immediate reply, open an issue on GitHub.',
+    zh: '你的留言会存入本站自己的数据库，由团队逐条查阅。若需即时回复，请在 GitHub 提交 Issue。'
   };
 
   /* the in-page anchor for a route, so #/docs can name its own section id */
