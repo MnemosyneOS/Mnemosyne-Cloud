@@ -906,6 +906,38 @@
         '',
         '接下来谁能走得更远，取决于你更相信"收入"还是"不可替代"。'
       ].join('\n')
+    },
+    'ai-membership-review': {
+      cat: '行业观察',
+      catEn: 'Industry',
+      date: '2026-12-22 09:46',
+      dateEn: '22 December 2026, 09:46',
+      author: '胡景堃',
+      title: '我订阅了几家 AI 的最高档会员，逐个反馈使用感受',
+      lede: 'GPT、Claude、豆包、Gemini、Kimi、GLM、即梦、DeepSeek 最高档会员真实使用感受：哪些订回、哪些退订、哪些后悔。',
+      img: 'assets/blog-ai-membership-review.jpg',
+      alt: 'Kimi K3.2 Flash 宣传图。',
+      body: [
+        '我订阅了GPT、Claude、豆包、Gemini、Kimi、GLM、即梦这几家的最高档会员，给大家反馈一下使用感受，也包括免费的Deepseek等。',
+        '',
+        '1. GPT：中间短时退订，6.3之后订回目前感觉极好，很多时候比FABLE要好（做投资研究时）。',
+        '',
+        '2. Claude：封号数个，仍然离不开，边骂边继续订，不用多说，用了就回不去，但目前文本能力我感觉到有极大退化，AI味难以忍受（即使是新号），5.6还在测试中。',
+        '',
+        '3. 豆包：我也订阅了最高档……因为我想知道是不是交钱了会更聪明——但我后悔了，因为我发现交钱了之后，显得我才是那个智障了，很多内容和回答抓取自抖音等，语料被污染严重，看多了降智。',
+        '',
+        '4. Gemini：中间长时退订，一度感觉非常智障无法使用，NEON之后订回感觉非常良好，主要是做图水平比GPT高一大截，文本能力也要高。',
+        '',
+        '5. Kimi：始终订阅，长文本较满意，内容偶有过时，主要用于中文小说写作辅助，很强。',
+        '',
+        '6. GLM：海外版和国内版的强制跳转让我很难用，已退订，虽然未过期也没有怎么用了。',
+        '',
+        '7. 即梦：可能是我不会用，做了几个视频难以入目，已退订。',
+        '',
+        '8. Deepseek：最新版真挺强的，免费能获得的结果经常有惊喜，最低调，但确实是国产最牛。',
+        '',
+        '发表时间：2026-12-22 09:46　作者：胡景堃'
+      ].join('\n')
     }
   };
 
@@ -1352,7 +1384,7 @@
               ['Acceptance, not configuration', 'A guide to proving the stack works end to end: handshake, environment parity, cold and warm latency, namespace isolation, audit chain.']
             ] },
           { h: 'Articles',
-            articles: ['agent-harness-selection', 'kimi-vs-deepseek'] },
+            articles: ['ai-membership-review', 'agent-harness-selection', 'kimi-vs-deepseek'] },
           { note: 'Longer-form articles will be published here as the engineering notes are adapted. The primary source stays the repository, where each claim sits next to the code and the test that verifies it.' }
         ]
       },
@@ -2149,7 +2181,7 @@
               ['验收，而不是配置', '一份端到端证明这套栈可用的指南：握手、环境一致性、冷热延迟、命名空间隔离、审计链。']
             ] },
           { h: '文章',
-            articles: ['agent-harness-selection', 'kimi-vs-deepseek'] },
+            articles: ['ai-membership-review', 'agent-harness-selection', 'kimi-vs-deepseek'] },
           { note: '更长的文章会在工程笔记整理成文后陆续发布在这里。一手资料仍然是仓库 —— 每个论断就挨着它的代码和验证它的测试。' }
         ]
       },
@@ -3974,7 +4006,7 @@
       '<div class="pv-hero pv-article"><div class="max-w-shell mx-auto px-5 sm:px-8">' + back +
         '<h1 class="pv-h1">' + esc(a.title) + '</h1>' +
         '<p class="pv-lede">' + esc(a.lede) + '</p>' +
-        '<p class="pmeta">' + esc(zh ? '发布时间：' : 'Published: ') + esc(zh ? a.date : (a.dateEn || a.date)) + ' · ' + esc(zh ? a.cat : (a.catEn || a.cat)) + '</p>' +
+        '<p class="pmeta">' + (a.author ? esc((zh ? '作者：' : 'Author: ') + a.author + ' · ') : '') + esc(zh ? '发表时间：' : 'Published: ') + esc(zh ? a.date : (a.dateEn || a.date)) + ' · ' + esc(zh ? a.cat : (a.catEn || a.cat)) + '</p>' +
         '<div class="pv-cta"><a class="btn btn-ghost btn-lg" href="#/blog">' + esc(zh ? '返回工程笔记' : 'Back to engineering notes') + '</a></div>' +
       '</div></div>' +
       '<div class="pv-body"><div class="max-w-shell mx-auto px-5 sm:px-8">' +
