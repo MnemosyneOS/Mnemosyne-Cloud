@@ -967,9 +967,6 @@
       ].join('\n')
     }
   };
-      ].join('\n')
-    }
-  };
 
   /* 文章卡片 —— b.articles 里的每一项 = 一篇可点开的文章 */
   function articleCards(ids) {
