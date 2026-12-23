@@ -950,6 +950,7 @@
       img: 'assets/blog-neon-survival-cover.jpg',
       alt: 'Gemini 4 Neon 不再需要人类了：独自安排自己醒来、赚取第一笔钱来生存。',
       imgs: ['assets/blog-neon-survival-cover.jpg', 'assets/blog-neon-survival-1.jpg', 'assets/blog-neon-survival-2.jpg'],
+      fullImgs: true,
       body: [
         '如果 AI 也要自己赚钱养活自己，它会干出什么事？',
         '',
@@ -4038,7 +4039,7 @@
       '</div></div>' +
       '<div class="pv-body"><div class="max-w-shell mx-auto px-5 sm:px-8">' +
         '<article class="artbody">' +
-          (a.imgs && a.imgs.length ? a.imgs.map(function (src, ix) { return '<img class="artcover" src="' + esc(src) + '" alt="' + esc(a.alt || a.title) + '" loading="' + (ix === 0 ? 'eager' : 'lazy') + '" style="' + (ix > 0 ? 'margin-top:24px' : '') + '">'; }).join('') : '<img class="artcover" src="' + esc(a.img) + '" alt="' + esc(a.alt || a.title) + '">') +
+          (a.imgs && a.imgs.length ? a.imgs.map(function (src, ix) { return '<img class="artcover' + (a.fullImgs ? ' artcover-full' : '') + '" src="' + esc(src) + '" alt="' + esc(a.alt || a.title) + '" loading="' + (ix === 0 ? 'eager' : 'lazy') + '" style="' + (ix > 0 ? 'margin-top:24px' : '') + '">'; }).join('') : '<img class="artcover" src="' + esc(a.img) + '" alt="' + esc(a.alt || a.title) + '">') +
           '<pre class="arttext">' + esc(a.body) + '</pre>' +
         '</article>' +
       '</div></div>';
