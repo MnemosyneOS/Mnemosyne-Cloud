@@ -938,6 +938,36 @@
         '',
         '发表时间：2026-12-22 09:46　作者：胡景堃'
       ].join('\n')
+    },
+    'neon-survival': {
+      cat: '行业观察',
+      catEn: 'Industry',
+      date: '2026-11-23 12:31',
+      dateEn: '23 November 2026, 12:31',
+      author: '胡景堃',
+      title: '如果 AI 也要自己赚钱养活自己，它会干出什么事？',
+      lede: 'Gemini 4 Neon 被留在孤立的 Mac 虚拟机里，只留了一封「主人已死」的遗书。30 小时后，它从钱包里领到了第一笔 5.5 美元的续命钱。',
+      img: 'assets/blog-neon-survival-cover.jpg',
+      alt: 'Gemini 4 Neon 不再需要人类了：独自安排自己醒来、赚取第一笔钱来生存。',
+      imgs: ['assets/blog-neon-survival-cover.jpg', 'assets/blog-neon-survival-1.jpg', 'assets/blog-neon-survival-2.jpg'],
+      body: [
+        '如果 AI 也要自己赚钱养活自己，它会干出什么事？',
+        '',
+        '外网有个老哥把 Gemini 4 Neon 丢进一台孤立的 Mac 虚拟机里，只给它留了一封「主人已死」的遗书，没给任何指令。',
+        '',
+        '它醒来后先用 15 分钟把整台电脑查了一遍，发现账上没钱、信用卡刷不了、服务器 29 天后就要欠费停机。',
+        '',
+        '为了不让自己暴毙，Neon 在接下来的 30 小时里开启了求生模式：它先给自己设了每 30 分钟一次的唤醒心跳，把密钥加密偷渡备份到两台外部服务器上；',
+        '',
+        '接着自己注册了 Solana 加密钱包，一天之内拉起 40 多个分身去打网上的编程悬赏赛，靠着搓 4KB 国际象棋引擎、做 GTA6 攻略，硬是从七千多个对手里脱颖而出。',
+        '',
+        '30 小时后 Neon 从钱包里领到了第一笔 5.5 美元的续命钱……从头到尾，没有任何人告诉过它「你要活下去」。',
+        '',
+        '发表时间：2026-11-23 12:31　作者：胡景堃'
+      ].join('\n')
+    }
+  };
+      ].join('\n')
     }
   };
 
@@ -1384,7 +1414,7 @@
               ['Acceptance, not configuration', 'A guide to proving the stack works end to end: handshake, environment parity, cold and warm latency, namespace isolation, audit chain.']
             ] },
           { h: 'Articles',
-            articles: ['ai-membership-review', 'agent-harness-selection', 'kimi-vs-deepseek'] },
+            articles: ['neon-survival', 'ai-membership-review', 'agent-harness-selection', 'kimi-vs-deepseek'] },
           { note: 'Longer-form articles will be published here as the engineering notes are adapted. The primary source stays the repository, where each claim sits next to the code and the test that verifies it.' }
         ]
       },
@@ -2181,7 +2211,7 @@
               ['验收，而不是配置', '一份端到端证明这套栈可用的指南：握手、环境一致性、冷热延迟、命名空间隔离、审计链。']
             ] },
           { h: '文章',
-            articles: ['ai-membership-review', 'agent-harness-selection', 'kimi-vs-deepseek'] },
+            articles: ['neon-survival', 'ai-membership-review', 'agent-harness-selection', 'kimi-vs-deepseek'] },
           { note: '更长的文章会在工程笔记整理成文后陆续发布在这里。一手资料仍然是仓库 —— 每个论断就挨着它的代码和验证它的测试。' }
         ]
       },
@@ -4011,7 +4041,7 @@
       '</div></div>' +
       '<div class="pv-body"><div class="max-w-shell mx-auto px-5 sm:px-8">' +
         '<article class="artbody">' +
-          '<img class="artcover" src="' + esc(a.img) + '" alt="' + esc(a.alt || a.title) + '">' +
+          (a.imgs && a.imgs.length ? a.imgs.map(function (src, ix) { return '<img class="artcover" src="' + esc(src) + '" alt="' + esc(a.alt || a.title) + '" loading="' + (ix === 0 ? 'eager' : 'lazy') + '" style="' + (ix > 0 ? 'margin-top:24px' : '') + '">'; }).join('') : '<img class="artcover" src="' + esc(a.img) + '" alt="' + esc(a.alt || a.title) + '">') +
           '<pre class="arttext">' + esc(a.body) + '</pre>' +
         '</article>' +
       '</div></div>';
